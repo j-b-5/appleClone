@@ -77,3 +77,27 @@ img {
   height:580px;
 }
 
+/* section-five styling start here */
+/* fifth-wrapper left-wrapper styling */
+.fifth-wrapper .left-wrapper{
+  background-image: url(../images/home/apple-tv-background.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height:580px;
+}
+.thrailer a{
+  color:#171BEE;  
+}
+.logo-wrapper-2{
+  padding:200px 0 200px;
+}
+/* fifth-wrapper right-wrapper styling */
+.fifth-wrapper .right-wrapper{
+  background-image: url(../images/home/air-pods.jpg);
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-size: initial;
+  background-color: black;
+  height:580px;
+}
