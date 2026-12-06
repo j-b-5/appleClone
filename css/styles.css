@@ -59,4 +59,21 @@ img {
   background-size: cover;
   height: 580px;
 } 
+/* section-four styling start here */
+/* fourth-wrapper left-wrapper styling */
+.fourth-wrapper .left-wrapper{
+  background-image: url(../images/home/watch-series-5.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height:580px;
+}
+/* fourth-wrapper right-wrapper styling */
+.fourth-wrapper .right-wrapper{
+  background-image: url(../images/home/apple-card.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height:580px;
+}
 
