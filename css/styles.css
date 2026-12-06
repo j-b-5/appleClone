@@ -101,3 +101,23 @@ img {
   background-color: black;
   height:580px;
 }
+
+/* section-six styling start here */
+/* sixth-wrapper left-wrapper styling */
+.sixth-wrapper .left-wrapper{
+  background-image: url(../images/home/macbook-pro.jpg);
+  background-position: bottom;
+  background-size: initial;
+  background-repeat: no-repeat;
+  height:580px;
+  background-color: #FAFAFA;
+}
+/* sixth-wrapper right-wrapper styling */
+.sixth-wrapper .right-wrapper{
+  background-image: url(../images/home/new-ipad.jpg);
+  background-position:center;
+ background-repeat: no-repeat;
+ background-size: cover;
+ height:580px;
+}
+
